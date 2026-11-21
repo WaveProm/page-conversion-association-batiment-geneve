@@ -46,3 +46,6 @@ Sort:
 | which page confirms a form | `lead_forms` | `submit_lead` | `lead_forms` |
 
 ## Amendments
+- `src/lib/kept_images.ts` holds each kept image with its size, its dominant-hue mask class and its aspect class, read by `Photo`, `Hero` and `SplitSection`; one row of the Checks table: it confines which file shows where and how it is masked.
+- `src/lib/event.ts` holds the two outbound links of the event, the itinerary and the calendar entry.
+- `ContactForm` and `TextField` replace the template's `Field` for the two forms; `Field` stays unused, kept until its removal is approved.

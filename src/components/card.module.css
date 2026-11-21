@@ -1,0 +1,68 @@
+.root {
+  --card-ink: var(--tone-ink, #1d1d1f);
+  --card-muted: var(--tone-muted, rgb(29 29 31 / 0.62));
+  --card-radius: 1.25rem;
+  --card-gutter: 0.5rem;
+  --card-line: var(--tone-line, rgb(29 29 31 / 0.16));
+  --card-line-low: var(--tone-line-low, rgb(29 29 31 / 0.08));
+  --card-edge: var(--tone-edge, rgb(29 29 31 / 0.1));
+  --card-frame: var(--tone-frame, #f5f5f7);
+  --card-surface: var(--tone-surface, #fff);
+  --card-wash: var(--tone-wash, rgb(29 29 31 / 0.04));
+  --card-shadow: var(--tone-shadow, rgb(0 0 0 / 0.12));
+  --card-selected: var(--tone-selected, #1d1d1f);
+  --card-on-selected: var(--tone-on-selected, #fff);
+  color: var(--card-ink);
+}
+
+.dark {
+  --tone-ink: #fff;
+  --tone-muted: rgb(255 255 255 / 0.72);
+  --tone-line: rgb(255 255 255 / 0.18);
+  --tone-line-low: rgb(255 255 255 / 0.06);
+  --tone-edge: rgb(255 255 255 / 0.15);
+  --tone-frame: rgb(255 255 255 / 0.07);
+  --tone-surface: linear-gradient(
+    160deg,
+    rgb(255 255 255 / 0.12),
+    rgb(255 255 255 / 0.05)
+  );
+  --tone-wash: rgb(0 0 0 / 0.18);
+  --tone-selected: #fff;
+  --tone-on-selected: #000;
+}
+
+.bento {
+  display: grid;
+  gap: var(--card-gutter);
+  padding: var(--card-gutter);
+  border-radius: calc(var(--card-radius) + var(--card-gutter));
+  background: var(--card-frame);
+  -webkit-backdrop-filter: blur(28px) saturate(1.2);
+  backdrop-filter: blur(28px) saturate(1.2);
+  box-shadow:
+    0 0 0 1px var(--card-edge),
+    0 8px 24px -6px var(--card-shadow),
+    0 30px 80px -10px var(--card-shadow);
+}
+
+.card {
+  border-radius: var(--card-radius);
+  border-top: 1px solid var(--card-line);
+  border-bottom: 1px solid var(--card-line-low);
+  background: var(--card-surface);
+}
+
+.light {
+  --tone-ink: #1d1d1f;
+  --tone-muted: rgb(29 29 31 / 0.62);
+  --tone-line: rgb(255 255 255 / 1);
+  --tone-line-low: rgb(29 29 31 / 0.1);
+  --tone-edge: rgb(255 255 255 / 0.22);
+  --tone-frame: rgb(255 255 255 / 0.16);
+  --tone-surface: #fff;
+  --tone-wash: rgb(29 29 31 / 0.04);
+  --tone-selected: #1d1d1f;
+  --tone-on-selected: #fff;
+  color: var(--card-ink);
+}
