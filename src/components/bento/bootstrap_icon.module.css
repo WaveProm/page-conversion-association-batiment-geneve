@@ -22,3 +22,7 @@
 .sign-turn-right {
   --glyph: url(/symbols/sign-turn-right.svg);
 }
+
+.train-lightrail-front-fill {
+  --glyph: url(/symbols/train-lightrail-front-fill.svg);
+}

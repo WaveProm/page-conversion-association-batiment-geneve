@@ -16,7 +16,7 @@ export const Hero = ({
   heading: ReactNode;
   proof: ReactNode;
   actions: ReactNode;
-  details: ReactNode;
+  details?: ReactNode;
 }) => (
   <section
     className={`${styles.root} ${styles.dark} relative overflow-hidden bg-ink`}
@@ -55,9 +55,11 @@ export const Hero = ({
           <div className={`${styles.bento} mb-2 sm:contents!`}>{proof}</div>
           <div className="grid gap-(--card-gutter)">{actions}</div>
         </div>
-        <p className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-[13px] text-white/75">
-          {details}
-        </p>
+        {details !== undefined && (
+          <p className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-[13px] text-white/75">
+            {details}
+          </p>
+        )}
       </div>
     </div>
   </section>
@@ -68,7 +70,7 @@ export const HeroTitle = ({
   title,
   children,
 }: {
-  eyebrow?: string;
+  eyebrow?: ReactNode;
   title: ReactNode;
   children?: ReactNode;
 }) => (

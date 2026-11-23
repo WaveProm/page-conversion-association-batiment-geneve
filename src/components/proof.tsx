@@ -10,7 +10,7 @@ export const Badge = ({
   children: ReactNode;
 }) => (
   <li
-    className={`${styles.card} flex min-w-0 items-center justify-center gap-[0.4em] px-2 py-3 text-center text-balance ${wide ? "col-span-2" : ""}`}
+    className={`${styles.card} flex min-w-0 items-center justify-center gap-[0.4em] px-4 py-3 text-center text-balance ${wide ? "col-span-2" : ""}`}
   >
     {children}
   </li>

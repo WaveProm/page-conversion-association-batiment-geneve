@@ -168,7 +168,7 @@ export const EventGuests = () => (
       />
       <Bento as="ul" className="lg:grid-cols-2">
         <Card as="li" className="p-5 text-lg leading-snug sm:p-6">
-          Entrée libre : vous ne réglez que votre repas et vos boissons.
+          Vous ne réglez que votre repas et vos boissons.
         </Card>
         <Card as="li" className="p-5 text-lg leading-snug sm:p-6">
           Le déjeuner est ouvert aux patrons et aux représentants d'une
