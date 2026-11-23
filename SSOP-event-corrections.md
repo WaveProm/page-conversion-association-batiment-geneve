@@ -49,3 +49,4 @@ Sort:
 ## Amendments
 - L'icône tram reçoit un `<title>` comme les autres icônes copiées : sans lui, la règle `noSvgWithoutTitle` de Biome refuse le fichier.
 - Le sur-titre de l'événement garde la taille de celui de la landing, déjà plus petit que le titre : seul l'italique le distingue.
+- `Badge` prend `grow` : les pills remplissent chaque rangée de `BadgeRow`, sans espace vide en bout de rangée, à la demande de Gray.
