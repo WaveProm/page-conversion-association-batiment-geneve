@@ -13,11 +13,12 @@ import { kept_videos } from "@/lib/kept_videos";
 export const EventHero = () => (
   <Hero
     video={kept_videos.power_team}
+    large_logo
     heading={
       <HeroTitle
         eyebrow={
           <span className="inline-flex items-center gap-[0.4em] text-star italic">
-            <Glyph name="house" className="size-[1em] bg-white" />
+            <Glyph name="house" className="size-[1em] bg-star" />
             <span>Entrepreneurs du bâtiment&nbsp;:</span>
           </span>
         }
@@ -49,7 +50,9 @@ export const EventHero = () => (
       </BadgeRow>
     }
     actions={
-      <CallToAction href="#inscription">Je réserve ma place</CallToAction>
+      <CallToAction href="#inscription" tone="brand">
+        Je réserve ma place
+      </CallToAction>
     }
   />
 );
