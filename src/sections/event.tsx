@@ -16,12 +16,9 @@ export const EventHero = () => (
     heading={
       <HeroTitle
         eyebrow={
-          <span className="inline-flex items-center gap-[0.4em] italic">
+          <span className="inline-flex items-center gap-[0.4em] text-star italic">
             <Glyph name="house" className="size-[1em] bg-white" />
-            <span>
-              Entrepreneurs du <span className="text-logo-red">bâtiment</span>
-              &nbsp;:
-            </span>
+            <span>Entrepreneurs du bâtiment&nbsp;:</span>
           </span>
         }
         title="Venez réseauter autour d'une fondue&nbsp;!"

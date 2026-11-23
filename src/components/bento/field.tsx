@@ -62,7 +62,7 @@ export const Field = ({ name, label, required, className }: field_props) => {
   return (
     <label htmlFor={id} className={cn("block min-w-0", className)}>
       <span className="sr-only">{label}</span>
-      <span className="flex min-h-11 items-center rounded-control border border-line-low bg-wash px-3 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-ink">
+      <span className="flex min-h-11 items-center rounded-control border border-line-low border-t-line bg-card bg-(image:--card-sheen) px-3 text-ink focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-ink">
         {name === "freetext" ? (
           <textarea
             id={id}
@@ -70,7 +70,7 @@ export const Field = ({ name, label, required, className }: field_props) => {
             placeholder={label}
             required={required}
             rows={freetext_rows}
-            className="w-full min-w-0 resize-none bg-transparent py-2.5 text-base font-light outline-none"
+            className="w-full min-w-0 resize-none bg-transparent py-2.5 text-base font-light outline-none placeholder:text-muted"
           />
         ) : (
           <input
@@ -79,7 +79,7 @@ export const Field = ({ name, label, required, className }: field_props) => {
             placeholder={label}
             required={required}
             spellCheck={false}
-            className="w-full min-w-0 bg-transparent text-base font-light tabular-nums outline-none"
+            className="w-full min-w-0 bg-transparent text-base font-light tabular-nums outline-none placeholder:text-muted"
             {...attributes[name]}
           />
         )}
