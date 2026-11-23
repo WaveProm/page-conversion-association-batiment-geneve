@@ -38,8 +38,12 @@ export const GoogleRating = () => (
   </>
 );
 
-export const MemberQuote = () => (
-  <figure className={`${styles.card} p-5`}>
+export const MemberQuote = ({
+  className = `${styles.card} p-5`,
+}: {
+  className?: string;
+}) => (
+  <figure className={className}>
     <blockquote className="text-[17px] leading-snug font-light text-balance">
       «&nbsp;Sa synergie est sa force, et cela me plaît dans ce monde si
       concurrentiel.&nbsp;»

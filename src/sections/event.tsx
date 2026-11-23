@@ -4,7 +4,7 @@ import { ContactForm } from "@/components/contact_form";
 import { Glyph, type glyph_name } from "@/components/glyph";
 import { Hero, HeroTitle } from "@/components/hero";
 import { Photo } from "@/components/photo";
-import { AuthorityProof, Badge, BadgeRow } from "@/components/proof";
+import { Badge, BadgeRow, MemberQuote } from "@/components/proof";
 import { SectionTitle, SplitSection } from "@/components/split_section";
 import { directions_url } from "@/lib/event";
 import { kept_images } from "@/lib/kept_images";
@@ -81,30 +81,10 @@ export const EventPain = () => (
   </SplitSection>
 );
 
-export const EventAuthority = () => (
-  <section className={`${styles.root} bg-frame`}>
-    <div className="mx-auto max-w-[1440px] px-4 py-16 sm:px-6 lg:py-24">
-      <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-        <div className="max-w-2xl">
-          <SectionTitle>
-            Créé par des patrons du bâtiment genevois, pour des patrons comme
-            vous.
-          </SectionTitle>
-          <p className="text-[17px] leading-snug text-muted sm:text-lg">
-            Chaque mois, les membres de l&apos;Association Bâtiment Genève
-            déjeunent ensemble. Chaque trimestre, ils ouvrent leur table aux
-            patrons qui veulent les découvrir.
-          </p>
-          <AuthorityProof />
-        </div>
-        <figure className="relative aspect-[3/2] overflow-hidden rounded-[1.75rem] lg:aspect-auto lg:min-h-full">
-          <Photo
-            image={kept_images.meeting_support}
-            alt="Des patrons assis en rangs écoutent attentivement une présentation"
-            sizes="(min-width: 1024px) 50vw, 100vw"
-          />
-        </figure>
-      </div>
+export const EventMemberQuote = () => (
+  <section className={`${styles.root} bg-page`}>
+    <div className="mx-auto max-w-[1440px] px-4 py-24 sm:px-6 lg:py-32">
+      <MemberQuote className="mx-auto max-w-2xl text-center" />
     </div>
   </section>
 );

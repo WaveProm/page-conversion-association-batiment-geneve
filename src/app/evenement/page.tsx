@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { EventVenue } from "@/components/bento/event_venue";
-import { EventAuthority, EventHero, EventPain } from "@/sections/event";
+import { EventHero, EventMemberQuote, EventPain } from "@/sections/event";
 import {
   EventBooking,
   EventIntroductions,
@@ -18,7 +18,7 @@ const EventPage = () => (
   <main>
     <EventHero />
     <EventPain />
-    <EventAuthority />
+    <EventMemberQuote />
     <div className="font-system">
       <EventIntroductions />
       <EventTimeline />
