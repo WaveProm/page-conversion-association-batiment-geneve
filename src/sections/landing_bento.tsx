@@ -254,7 +254,7 @@ export const LandingJoin = () => (
           et cela me plaît dans ce monde si{" "}
           <span className="whitespace-nowrap">concurrentiel. »</span>
         </Quote>
-        <Button href="/evenement" tone="secondary">
+        <Button href="/evenement">
           Je participe le mercredi{" "}
           <span className="whitespace-nowrap">2 décembre</span>
         </Button>

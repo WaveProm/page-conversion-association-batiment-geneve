@@ -1,15 +1,11 @@
+import Image from "next/image";
 import { CallToAction } from "@/components/call_to_action";
 import styles from "@/components/card.module.css";
 import { ContactForm } from "@/components/contact_form";
 import { Glyph, type glyph_name } from "@/components/glyph";
 import { Hero, HeroTitle } from "@/components/hero";
 import { Photo } from "@/components/photo";
-import {
-  AuthorityProof,
-  Badge,
-  Badges,
-  GoogleRating,
-} from "@/components/proof";
+import { AuthorityProof, Badge, BadgeRow } from "@/components/proof";
 import { SectionTitle, SplitSection } from "@/components/split_section";
 import { kept_images } from "@/lib/kept_images";
 import { kept_videos } from "@/lib/kept_videos";
@@ -30,7 +26,7 @@ export const LandingHero = () => (
       />
     }
     proof={
-      <Badges>
+      <BadgeRow>
         <Badge>
           <Glyph name="shield" className="size-[1.25em] bg-star" />
           <span>
@@ -38,21 +34,23 @@ export const LandingHero = () => (
           </span>
         </Badge>
         <Badge>
-          <Glyph name="people" className="size-[1.25em] bg-star" />
-          <span>
-            <span className="text-star">1</span> entreprise par métier
-          </span>
+          <Image
+            src="/symbols/google2025.svg"
+            alt=""
+            width={20}
+            height={20}
+            className="size-[1.25em] shrink-0"
+          />
+          <Glyph name="stars" className="aspect-[128/24] h-[0.875em] bg-star" />
+          <span>Entreprises membres&nbsp;: 4,8/5 · 294&nbsp;avis</span>
         </Badge>
-        <Badge wide>
-          <GoogleRating />
-        </Badge>
-      </Badges>
+      </BadgeRow>
     }
     actions={
       <>
         <CallToAction href="#rejoindre">Je rejoins le réseau</CallToAction>
-        <CallToAction href="/evenement" tone="secondary">
-          Je découvre le réseau le mercredi 2&nbsp;décembre
+        <CallToAction href="/evenement">
+          Je participe le mercredi 2&nbsp;décembre
         </CallToAction>
       </>
     }

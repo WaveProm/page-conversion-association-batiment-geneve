@@ -24,9 +24,7 @@ const JoinConfirmationPage = () => (
       </p>
     </div>
     <CallToAction href="/evenement">Je réserve ma place</CallToAction>
-    <CallToAction href="/" tone="secondary">
-      Retour à l&apos;accueil
-    </CallToAction>
+    <CallToAction href="/">Retour à l&apos;accueil</CallToAction>
   </Confirmation>
 );
 

@@ -51,7 +51,7 @@ const EventConfirmationPage = () => (
     <CallToAction href={calendar_url} external>
       Ajouter à mon agenda
     </CallToAction>
-    <CallToAction href={directions_url} tone="secondary" external>
+    <CallToAction href={directions_url} external>
       Itinéraire
     </CallToAction>
   </Confirmation>

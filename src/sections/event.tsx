@@ -205,7 +205,7 @@ export const EventPractical = () => (
             Rue de Carouge&nbsp;92, 1205&nbsp;Genève · Parking de l&apos;Octroi
           </p>
         </div>
-        <CallToAction href={directions_url} tone="secondary" external>
+        <CallToAction href={directions_url} external>
           Itinéraire
         </CallToAction>
       </div>
