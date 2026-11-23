@@ -1,0 +1,18 @@
+.copy {
+  position: absolute;
+  z-index: -2;
+  left: var(--copy-x);
+  top: var(--copy-y);
+  width: var(--copy-w);
+  height: var(--copy-h);
+  max-width: none;
+  object-fit: cover;
+  object-position: var(--copy-position);
+  pointer-events: none;
+  visibility: hidden;
+  filter: saturate(190%) brightness(0.78) contrast(1.08);
+}
+
+.copy[data-aligned] {
+  visibility: visible;
+}

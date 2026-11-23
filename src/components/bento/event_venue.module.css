@@ -1,0 +1,100 @@
+.scene {
+  --aerial-ratio: calc(3680 / 2560);
+  --aerial-rade-u: 0.5054;
+  --aerial-rade-v: 0.8047;
+  --aerial-harbour-u: 0.5272;
+  --aerial-harbour-v: 0.7813;
+  --aerial-hue: 23 19 12;
+  --venue-hue: 14 22 18;
+
+  --aerial-w: 153rem;
+  --anchor-u: var(--aerial-harbour-u);
+  --anchor-v: var(--aerial-harbour-v);
+  --anchor-x: 50cqw;
+  --anchor-y: calc((var(--card-h) + var(--pad-scene) + 100cqh) / 2);
+
+  background: rgb(var(--aerial-hue));
+}
+
+@media (width >= 64rem) {
+  .scene {
+    --aerial-w: 91rem;
+    --anchor-u: var(--aerial-rade-u);
+    --anchor-v: var(--aerial-rade-v);
+    --anchor-x: calc(
+      var(--card-w) +
+      2 *
+      var(--pad-scene) +
+      0.226 *
+      (100cqw - var(--card-w) - 3 * var(--pad-scene))
+    );
+    --anchor-y: 78cqh;
+  }
+}
+
+.geo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  container-type: size;
+  overflow: hidden;
+}
+
+.geo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgb(var(--aerial-hue) / 0.8),
+    rgb(var(--aerial-hue) / 0) 58%
+  );
+}
+
+.aerial {
+  position: absolute;
+  width: var(--aerial-w);
+  aspect-ratio: 3680 / 2560;
+  left: calc(var(--anchor-x) - var(--aerial-w) * var(--anchor-u));
+  top: calc(
+    var(--anchor-y) -
+    var(--aerial-w) /
+    var(--aerial-ratio) *
+    var(--anchor-v)
+  );
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 4rem);
+  mask-image: linear-gradient(to bottom, transparent, #000 4rem);
+}
+
+.aerialPhoto {
+  filter: brightness(0.7) saturate(1.15);
+}
+
+.photo {
+  overflow: hidden;
+  background: rgb(var(--venue-hue));
+  box-shadow: var(--card-lift);
+}
+
+.scrim::before {
+  --scrim-fade: 6rem;
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--scrim-fade))
+    calc(-1 * (var(--pad-bento) + var(--pad-card)))
+    calc(-1 * (var(--pad-bento) + var(--pad-card)));
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgb(var(--venue-hue) / 0.8),
+    rgb(var(--venue-hue) / 0.6) calc(100% - var(--scrim-fade)),
+    rgb(var(--venue-hue) / 0)
+  );
+}
+
+.band {
+  background: rgb(255 59 48 / 0.65);
+}

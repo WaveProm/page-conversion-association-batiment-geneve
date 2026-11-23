@@ -1,20 +1,26 @@
+import { LandingAuthority, LandingHero, LandingPain } from "@/sections/landing";
 import {
-  LandingAuthority,
-  LandingBenefits,
-  LandingFinal,
-  LandingHero,
-  LandingPain,
-  LandingPlan,
-} from "@/sections/landing";
+  LandingExclusivity,
+  LandingFit,
+  LandingJoin,
+  LandingReturns,
+  LandingRevenue,
+  LandingSteps,
+} from "@/sections/landing_bento";
 
 const LandingPage = () => (
   <main>
     <LandingHero />
     <LandingPain />
     <LandingAuthority />
-    <LandingBenefits />
-    <LandingPlan />
-    <LandingFinal />
+    <div className="font-system">
+      <LandingReturns />
+      <LandingRevenue />
+      <LandingExclusivity />
+      <LandingSteps />
+      <LandingFit />
+      <LandingJoin />
+    </div>
   </main>
 );
 

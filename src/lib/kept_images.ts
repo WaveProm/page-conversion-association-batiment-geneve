@@ -85,3 +85,94 @@ export const kept_images = {
     aspect: "aspect-[4/5]",
   },
 } satisfies Record<string, kept_image>;
+
+export type bento_photo = {
+  src: `/images/${string}.${"jpg" | "webp"}`;
+  width: number;
+  height: number;
+};
+
+export type veiled_photo = bento_photo & {
+  veil: `[--photo-mask:#${string}]`;
+};
+
+export const bento_photos = {
+  desk_laughter: {
+    src: "/images/desk_laughter.jpg",
+    width: 3200,
+    height: 2133,
+    veil: "[--photo-mask:#15181e]",
+  },
+  site_plans: {
+    src: "/images/site_plans.jpg",
+    width: 3200,
+    height: 2134,
+    veil: "[--photo-mask:#1e1915]",
+  },
+  phone_laughter: {
+    src: "/images/phone_laughter.jpg",
+    width: 2143,
+    height: 3200,
+  },
+  empty_restaurant: {
+    src: "/images/empty_restaurant.jpg",
+    width: 3200,
+    height: 2145,
+  },
+  smiling_craftsman: {
+    src: "/images/smiling_craftsman.jpg",
+    width: 3200,
+    height: 2227,
+    veil: "[--photo-mask:#1b151e]",
+  },
+  glass_buffet: {
+    src: "/images/glass_buffet.jpg",
+    width: 3200,
+    height: 1798,
+    veil: "[--photo-mask:#151a1e]",
+  },
+  standing_chat: {
+    src: "/images/standing_chat.jpg",
+    width: 3200,
+    height: 2134,
+    veil: "[--photo-mask:#151a1e]",
+  },
+  evening_table: {
+    src: "/images/evening_table.jpg",
+    width: 3200,
+    height: 2145,
+    veil: "[--photo-mask:#1e1516]",
+  },
+  blank_cards: {
+    src: "/images/blank_cards.jpg",
+    width: 3200,
+    height: 2133,
+    veil: "[--photo-mask:#131920]",
+  },
+  glass_hall: {
+    src: "/images/glass_hall.jpg",
+    width: 3200,
+    height: 2130,
+    veil: "[--photo-mask:#151a1e]",
+  },
+  geneva_aerial_view: {
+    src: "/images/geneva_aerial_view.jpg",
+    width: 3680,
+    height: 2560,
+  },
+  geneva_aerial_view_blurred: {
+    src: "/images/geneva_aerial_view_blurred.jpg",
+    width: 700,
+    height: 487,
+  },
+  vieux_grenadiers: {
+    src: "/images/vieux_grenadiers.webp",
+    width: 1000,
+    height: 1350,
+  },
+  vieux_grenadiers_blurred: {
+    src: "/images/vieux_grenadiers_blurred.jpg",
+    width: 700,
+    height: 945,
+  },
+} satisfies Record<string, bento_photo | veiled_photo>;
