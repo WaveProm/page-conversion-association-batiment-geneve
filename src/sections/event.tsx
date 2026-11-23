@@ -197,7 +197,7 @@ export const EventPractical = () => (
             Restaurant des Vieux-Grenadiers
           </p>
           <p className="mt-1 text-[15px] text-(--card-muted)">
-            Rue de Carouge&nbsp;92, 1205&nbsp;Genève · Parking H&#8209;Cluse
+            Rue de Carouge&nbsp;92, 1205&nbsp;Genève · Parking de la rue Dancet
           </p>
         </div>
         <CallToAction href={directions_url} external>
