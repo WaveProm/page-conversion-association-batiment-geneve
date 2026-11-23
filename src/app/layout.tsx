@@ -11,7 +11,7 @@ const site_description =
   "Le réseau d'affaires des patrons genevois de la construction, du bâtiment et de l'immobilier : un déjeuner par mois, une seule entreprise par métier.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://association-batiment-geneve-v2.vercel.app"),
+  metadataBase: new URL("https://batiment-geneve.ch"),
   title: {
     default: site_title,
     template: `%s | ${site_title}`,
