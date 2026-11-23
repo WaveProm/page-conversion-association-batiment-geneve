@@ -271,7 +271,7 @@ export const LandingFinal = () => (
               Mercredi 2&nbsp;décembre, de 12&nbsp;h à 14&nbsp;h
             </h3>
             <p className="mt-1 text-[15px] leading-snug text-(--card-muted)">
-              Aux Vieux-Grenadiers, Genève. Entrée gratuite, 30&nbsp;places.
+              Aux Vieux-Grenadiers, Genève. 30&nbsp;places.
             </p>
           </div>
           <CallToAction href="/evenement">Je réserve ma place</CallToAction>
