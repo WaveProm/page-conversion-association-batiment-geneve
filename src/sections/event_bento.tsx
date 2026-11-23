@@ -164,7 +164,7 @@ export const EventBooking = () => (
           </p>
         }
       >
-        <Card className="grid gap-gutter p-gutter">
+        <Card className="grid gap-gutter px-gutter py-[calc(var(--spacing-gutter)_-_1px)]">
           <Field name="given-name" label="Prénom" required />
           <Field name="family-name" label="Nom" required />
           <Field name="email" label="Courriel" required />
