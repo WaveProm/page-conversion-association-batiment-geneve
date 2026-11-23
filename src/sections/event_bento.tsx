@@ -49,7 +49,7 @@ export const EventTimeline = () => (
             >
               3
             </span>
-            <span className="text-lg leading-snug">Tour de table</span>
+            <span className="text-lg leading-snug">Tour de présentation</span>
           </li>
           <li className="flex items-baseline gap-4 py-3">
             <span
@@ -146,7 +146,7 @@ export const EventBooking = () => (
     >
       <p>Restaurant des Vieux&#8209;Grenadiers</p>
     </SectionTitle>
-    <Bento>
+    <Bento className="[--radius-bento:calc(1.25rem_+_2_*_var(--spacing-gutter))]">
       <Chips>
         <Chip icon="calendar-event-fill">Mercredi 2&nbsp;décembre</Chip>
         <Chip icon="clock-fill">12h-14h</Chip>
