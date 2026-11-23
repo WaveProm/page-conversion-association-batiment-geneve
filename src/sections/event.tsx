@@ -108,7 +108,7 @@ export const EventProgram = () => (
             </Moment>
             <Moment glyph="shield">Présentation de l&apos;association</Moment>
             <Moment glyph="exchange">
-              Tour de table&nbsp;: votre entreprise en 30&nbsp;secondes
+              Tour de présentation&nbsp;: votre entreprise en 30&nbsp;secondes
             </Moment>
             <Moment glyph="ticket">Fondue</Moment>
             <Moment time="14 h" glyph="card">
