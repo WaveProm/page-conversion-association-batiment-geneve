@@ -63,13 +63,6 @@ export const kept_images = {
     mask: "from-[#10141e]",
     aspect: "aspect-[4/5]",
   },
-  business_cards: {
-    src: "/images/business_cards.png",
-    width: 1792,
-    height: 2240,
-    mask: "from-[#10131e]",
-    aspect: "aspect-[4/5]",
-  },
   pitch_circle: {
     src: "/images/pitch_circle.png",
     width: 2048,
