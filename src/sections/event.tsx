@@ -101,8 +101,8 @@ export const EventAuthority = () => (
         </div>
         <figure className="relative aspect-[3/2] overflow-hidden rounded-[1.75rem] lg:aspect-auto lg:min-h-full">
           <Photo
-            image={kept_images.round_table}
-            alt="Un patron présente son entreprise aux membres réunis autour de la table"
+            image={kept_images.meeting_support}
+            alt="Des patrons assis en rangs écoutent attentivement une présentation"
             sizes="(min-width: 1024px) 50vw, 100vw"
           />
         </figure>

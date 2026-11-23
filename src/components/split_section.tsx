@@ -17,7 +17,7 @@ export const SplitSection = (
   >
     <div className="grid w-full lg:grid-cols-2">
       {"video" in props ? (
-        <div className="relative aspect-[4/5] overflow-hidden lg:aspect-auto lg:min-h-[calc(100svh-10rem)]">
+        <div className="relative aspect-video overflow-hidden lg:aspect-auto lg:min-h-[calc(100svh-10rem)]">
           <LoopingVideo src={props.video.src} poster={props.video.poster} />
         </div>
       ) : (

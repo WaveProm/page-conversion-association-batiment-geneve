@@ -1,5 +1,5 @@
 export type kept_image = {
-  src: `/images/${string}.png`;
+  src: `/images/${string}.${"png" | "jpg"}`;
   width: number;
   height: number;
   mask: string;
@@ -20,6 +20,13 @@ export const kept_images = {
     height: 2240,
     mask: "from-[#10141e]",
     aspect: "aspect-[4/5]",
+  },
+  meeting_support: {
+    src: "/images/meeting_support.jpg",
+    width: 2400,
+    height: 1600,
+    mask: "from-[#73655b]",
+    aspect: "aspect-[3/2]",
   },
   round_table: {
     src: "/images/round_table.png",
