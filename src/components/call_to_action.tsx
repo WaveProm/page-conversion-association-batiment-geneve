@@ -22,7 +22,7 @@ export const Chevrons = () => (
 export const call_to_action_classes = (
   tone: keyof typeof tone_classes = "principal",
 ) =>
-  `flex min-h-14 w-full min-w-0 items-center rounded-(--card-radius) border px-4 py-3.5 text-left text-[16px] leading-snug font-medium sm:min-h-12 sm:py-3 sm:text-[15px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--card-ink) disabled:opacity-60 ${tone_classes[tone]}`;
+  `flex min-h-14 w-full min-w-0 cursor-pointer items-center rounded-(--card-radius) border px-4 py-3.5 text-left text-[16px] leading-snug font-medium sm:min-h-12 sm:py-3 sm:text-[15px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--card-ink) disabled:opacity-60 ${tone_classes[tone]}`;
 
 export const CallToAction = ({
   href,

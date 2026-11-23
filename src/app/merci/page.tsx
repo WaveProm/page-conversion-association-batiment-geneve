@@ -11,8 +11,10 @@ export const metadata: Metadata = {
 
 const JoinConfirmationPage = () => (
   <Confirmation
-    image={kept_images.lunch_table}
-    alt="Des patrons du bâtiment genevois déjeunent ensemble"
+    photo={{
+      image: kept_images.lunch_table,
+      alt: "Des patrons du bâtiment genevois déjeunent ensemble",
+    }}
     title="Votre demande est envoyée"
     lead="Le comité vous recontacte pour vous inviter à votre premier déjeuner des membres."
   >

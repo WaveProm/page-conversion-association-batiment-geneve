@@ -116,15 +116,6 @@ export const EventProgram = () => (
             </Moment>
           </ol>
         </div>
-        <figure
-          className={`relative overflow-hidden rounded-[1.75rem] ${kept_images.business_cards.aspect} lg:aspect-auto`}
-        >
-          <Photo
-            image={kept_images.business_cards}
-            alt="Une main tient en éventail les cartes de visite des invités de différents métiers"
-            sizes="(min-width: 1024px) 50vw, 100vw"
-          />
-        </figure>
       </div>
     </div>
   </section>

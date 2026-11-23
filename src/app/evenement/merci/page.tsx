@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import styles from "@/components/card.module.css";
 import { Confirmation } from "@/components/confirmation";
-import { kept_images } from "@/lib/kept_images";
 
 export const metadata: Metadata = {
   title: "Vous avez presque terminé",
@@ -9,11 +8,7 @@ export const metadata: Metadata = {
 };
 
 const EventConfirmationPage = () => (
-  <Confirmation
-    image={kept_images.business_cards}
-    alt="Une main tient en éventail les cartes de visite des invités"
-    title="Vous avez presque terminé"
-  >
+  <Confirmation title="Vous avez presque terminé">
     <div className={`${styles.card} p-5`}>
       <ol className="grid gap-3">
         <li className="flex gap-3">
