@@ -39,7 +39,7 @@ export const Hero = ({
       <div />
     </div>
     <div className="relative mx-auto flex min-h-[calc(100svh-1px)] w-full max-w-[1440px] flex-col justify-between gap-12 px-4 pt-6 pb-12 sm:min-h-svh sm:px-6 lg:pb-16">
-      <a href="/" className="w-fit">
+      <div className="w-fit">
         <Image
           src="/logo_abg_horizontal_inverse.svg"
           alt="Association Bâtiment Genève"
@@ -50,7 +50,7 @@ export const Hero = ({
             large_logo ? "h-13.5 w-auto sm:h-16.5" : "h-9 w-auto sm:h-11"
           }
         />
-      </a>
+      </div>
       <div>
         {heading}
         <div

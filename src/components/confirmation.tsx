@@ -22,14 +22,11 @@ export const Confirmation = ({
     <Photo image={image} alt={alt} sizes="100vw" preload />
     <div aria-hidden="true" className="absolute inset-0 bg-ink/65" />
     <div className="relative mx-auto flex w-full max-w-[1440px] flex-col justify-between gap-12 px-4 pt-6 pb-12 sm:px-6 lg:pb-16">
-      <a
-        href="/"
-        className="w-fit text-[15px] leading-tight font-semibold tracking-tight text-white"
-      >
+      <p className="w-fit text-[15px] leading-tight font-semibold tracking-tight text-white">
         Association
         <br />
         Bâtiment Genève
-      </a>
+      </p>
       <div className="max-w-xl">
         <h1 className="text-[clamp(2rem,9vw,3.5rem)] leading-[1.08] font-medium tracking-tight text-balance text-white">
           {title}
