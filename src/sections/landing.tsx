@@ -12,17 +12,22 @@ import {
 } from "@/components/proof";
 import { SectionTitle, SplitSection } from "@/components/split_section";
 import { kept_images } from "@/lib/kept_images";
+import { kept_videos } from "@/lib/kept_videos";
 
 export const LandingHero = () => (
   <Hero
-    image={kept_images.lunch_table}
-    alt="Des patrons du bâtiment genevois déjeunent ensemble, l'un tend sa carte de visite à un autre"
-    position="object-[50%_45%]"
+    video={kept_videos.power_team}
     heading={
-      <HeroTitle title="Transformez un déjeuner par mois en clients recommandés">
-        <p>+ Rencontrez les patrons du bâtiment genevois</p>
-        <p>+ Soyez la seule entreprise de votre métier à la table</p>
-      </HeroTitle>
+      <HeroTitle
+        eyebrow="Entrepreneurs du bâtiment genevois :"
+        title={
+          <>
+            Rejoignez le réseau qui transforme un{" "}
+            <br className="max-sm:hidden" />
+            déjeuner par mois en chiffre d'affaires
+          </>
+        }
+      />
     }
     proof={
       <Badges>
@@ -67,16 +72,11 @@ const Situation = ({ children }: { children: React.ReactNode }) => (
 );
 
 export const LandingPain = () => (
-  <SplitSection
-    image={kept_images.alone_at_night}
-    alt="Tard le soir, un patron seul à la table de sa cuisine devant ses devis"
-    position="object-[50%_40%]"
-  >
-    <SectionTitle>Ces situations vous parlent&nbsp;?</SectionTitle>
+  <SplitSection video={kept_videos.city_lights}>
+    <SectionTitle>Vos affaires dépendent encore du hasard&nbsp;?</SectionTitle>
     <ul className={styles.root}>
       <Situation>
-        Vous passez vos journées sur les chantiers sans échanger avec
-        d&apos;autres patrons du métier.
+        Vous passez vos journées sur le terrain et vos soirées au bureau.
       </Situation>
       <Situation>
         Vous portez seul les décisions et les coups durs de votre entreprise.
@@ -84,10 +84,6 @@ export const LandingPain = () => (
       <Situation>
         Vous cherchez un professionnel fiable à recommander, sans savoir à qui
         faire confiance.
-      </Situation>
-      <Situation>
-        Vos nouvelles affaires dépendent du bouche-à-oreille, sans rien de
-        régulier.
       </Situation>
     </ul>
   </SplitSection>
@@ -99,7 +95,8 @@ export const LandingAuthority = () => (
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
         <div className="max-w-2xl">
           <SectionTitle>
-            Créé par des patrons du bâtiment, pour les patrons du bâtiment
+            Créé par des patrons du bâtiment genevois, pour des patrons comme
+            vous.
           </SectionTitle>
           <p className="text-[17px] leading-snug text-muted sm:text-lg">
             En 2023, des patrons genevois de la construction, du bâtiment et de
@@ -110,8 +107,8 @@ export const LandingAuthority = () => (
         </div>
         <figure className="relative aspect-[3/2] overflow-hidden rounded-[1.75rem] lg:aspect-auto lg:min-h-full">
           <Photo
-            image={kept_images.round_table}
-            alt="Un patron présente son entreprise aux membres réunis autour de la table"
+            image={kept_images.meeting_support}
+            alt="Des patrons assis en rangs écoutent attentivement une présentation"
             sizes="(min-width: 1024px) 50vw, 100vw"
             position="object-[50%_50%]"
           />
