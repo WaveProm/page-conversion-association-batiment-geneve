@@ -4,7 +4,7 @@ import { ContactForm } from "@/components/contact_form";
 import { Glyph, type glyph_name } from "@/components/glyph";
 import { Hero, HeroTitle } from "@/components/hero";
 import { Photo } from "@/components/photo";
-import { AuthorityProof, Badge, Badges } from "@/components/proof";
+import { AuthorityProof, Badge, BadgeRow } from "@/components/proof";
 import { SectionTitle, SplitSection } from "@/components/split_section";
 import { directions_url } from "@/lib/event";
 import { kept_images } from "@/lib/kept_images";
@@ -14,41 +14,38 @@ export const EventHero = () => (
   <Hero
     video={kept_videos.wine_glasses}
     heading={
-      <HeroTitle title="Transformez votre pause de midi du mercredi 2 décembre en carnet d'adresses du bâtiment genevois.">
-        <p>+ Mercredi 2&nbsp;décembre, de 12&nbsp;h à 14&nbsp;h</p>
-        <p>+ Aux Vieux-Grenadiers, à Genève</p>
-      </HeroTitle>
+      <HeroTitle title="Transformez votre pause de midi du mercredi 2 décembre en carnet d'adresses du bâtiment genevois." />
     }
     proof={
-      <Badges>
+      <BadgeRow>
         <Badge>
-          <Glyph name="ticket" className="size-[1.25em] bg-star" />
-          <span>
-            Entrée <span className="text-star">gratuite</span>
-          </span>
+          <Glyph name="calendar_event" className="size-[1.25em] bg-star" />
+          <span>Mercredi 2&nbsp;décembre</span>
+        </Badge>
+        <Badge>
+          <Glyph name="clock" className="size-[1.25em] bg-star" />
+          <span>12h-14h</span>
+        </Badge>
+        <Badge>
+          <Glyph name="place" className="size-[1.25em] bg-star" />
+          <span>Aux Vieux-Grenadiers</span>
+        </Badge>
+        <Badge>
+          <Glyph name="door" className="size-[1.25em] bg-star" />
+          <span>Entrée libre</span>
         </Badge>
         <Badge>
           <Glyph name="people" className="size-[1.25em] bg-star" />
-          <span>
-            <span className="text-star">30</span> places
-          </span>
+          <span>30 places</span>
         </Badge>
-        <Badge wide>
-          <Glyph name="calendar" className="size-[1.25em] bg-star" />
-          <span>
-            Inscription jusqu&apos;au{" "}
-            <span className="text-star">lundi 30&nbsp;novembre</span>
-          </span>
+        <Badge>
+          <Glyph name="hourglass" className="size-[1.25em] bg-star" />
+          <span>Inscriptions jusqu&apos;au lundi 30&nbsp;novembre</span>
         </Badge>
-      </Badges>
+      </BadgeRow>
     }
     actions={
-      <>
-        <CallToAction href="#inscription">Je réserve ma place</CallToAction>
-        <CallToAction href="#programme" tone="secondary">
-          Voir le programme
-        </CallToAction>
-      </>
+      <CallToAction href="#inscription">Je réserve ma place</CallToAction>
     }
     details={
       <>

@@ -1,0 +1,24 @@
+.icon {
+  -webkit-mask: var(--glyph) center / contain no-repeat;
+  mask: var(--glyph) center / contain no-repeat;
+}
+
+.calendar-event-fill {
+  --glyph: url(/symbols/calendar-event-fill.svg);
+}
+
+.clock-fill {
+  --glyph: url(/symbols/clock-fill.svg);
+}
+
+.geo-alt-fill {
+  --glyph: url(/symbols/geo-alt-fill.svg);
+}
+
+.p-square-fill {
+  --glyph: url(/symbols/p-square-fill.svg);
+}
+
+.sign-turn-right {
+  --glyph: url(/symbols/sign-turn-right.svg);
+}

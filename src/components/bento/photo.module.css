@@ -1,0 +1,24 @@
+.scene {
+  background:
+    linear-gradient(
+      to bottom,
+      transparent 55%,
+      color-mix(in srgb, var(--photo-mask) 35%, transparent) 78%,
+      color-mix(in srgb, var(--photo-mask) 85%, transparent)
+    ),
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--photo-mask) 85%, transparent),
+      color-mix(in srgb, var(--photo-mask) 70%, transparent) 35%,
+      transparent 62%
+    );
+}
+
+.card {
+  background: linear-gradient(
+    to bottom,
+    transparent 55%,
+    color-mix(in srgb, var(--photo-mask) 35%, transparent) 78%,
+    color-mix(in srgb, var(--photo-mask) 85%, transparent)
+  );
+}

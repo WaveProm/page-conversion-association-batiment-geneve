@@ -1,0 +1,107 @@
+.scene {
+  --radius-scene: 3.25rem;
+  --pad-scene: 0.5rem;
+  --radius-bento: calc(var(--radius-scene) - var(--pad-scene));
+  --pad-bento: 0.5rem;
+  --radius-card: calc(var(--radius-bento) - var(--pad-bento));
+  --pad-card: 1rem;
+  --radius-box: calc(var(--radius-card) - var(--pad-card));
+  --card-w: 27.5rem;
+  --card-h: calc((100cqw - 2 * var(--pad-scene)) * 1.25);
+  --pill-body: rgb(12 16 24 / 0.32);
+  --frame-body: rgb(12 16 24 / 0.1);
+  --card-lift: 0 1px 3px rgb(0 0 0 / 0.16), 0 14px 32px -14px rgb(0 0 0 / 0.5);
+
+  container-type: inline-size;
+  isolation: isolate;
+  overflow: hidden;
+  box-shadow:
+    0 8px 24px -6px rgb(0 0 0 / 0.12),
+    0 30px 80px -10px rgb(0 0 0 / 0.12);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (width >= 64rem) {
+  .scene {
+    --card-h: calc(43cqw + 4.5rem);
+  }
+}
+
+.hairline::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    var(--hairline-top),
+    var(--hairline-top) 22%,
+    var(--hairline-middle) 50%,
+    var(--hairline-bottom) 78%,
+    var(--hairline-bottom)
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+}
+
+.light {
+  --hairline-top: rgb(255 255 255 / 0.55);
+  --hairline-middle: rgb(255 255 255 / 0.14);
+  --hairline-bottom: rgb(255 255 255 / 0.08);
+  position: relative;
+}
+
+.soft {
+  --hairline-top: rgb(255 255 255 / 0.3);
+  --hairline-middle: rgb(255 255 255 / 0.07);
+  --hairline-bottom: rgb(255 255 255 / 0.04);
+  position: relative;
+}
+
+.hairlineY {
+  --hairline-bottom: rgb(255 255 255 / 0.24);
+}
+
+.hairlineY::before {
+  padding-inline: 0;
+}
+
+.frost {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.frost::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: var(--pill-body);
+}
+
+.veil::after {
+  background: var(--frame-body);
+}
+
+.box {
+  background: rgb(255 255 255 / 0.14);
+}
+
+.action {
+  background: linear-gradient(to bottom, #0a84ff, #0071e3);
+  color: #fff;
+}

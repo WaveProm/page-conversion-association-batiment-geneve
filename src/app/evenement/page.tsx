@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
+import { EventVenue } from "@/components/bento/event_venue";
+import { EventAuthority, EventHero, EventPain } from "@/sections/event";
 import {
-  EventAuthority,
-  EventHero,
-  EventPain,
-  EventPractical,
-  EventProgram,
-  EventRegistration,
-} from "@/sections/event";
+  EventBooking,
+  EventGuests,
+  EventIntroductions,
+  EventTimeline,
+} from "@/sections/event_bento";
 
 export const metadata: Metadata = {
   title: "Mercredi 2 décembre, Aux Vieux-Grenadiers",
@@ -19,9 +19,13 @@ const EventPage = () => (
     <EventHero />
     <EventPain />
     <EventAuthority />
-    <EventProgram />
-    <EventPractical />
-    <EventRegistration />
+    <div className="font-system">
+      <EventIntroductions />
+      <EventTimeline />
+      <EventVenue />
+      <EventGuests />
+      <EventBooking />
+    </div>
   </main>
 );
 
