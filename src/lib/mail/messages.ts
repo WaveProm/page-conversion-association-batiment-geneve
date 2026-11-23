@@ -1,5 +1,4 @@
 import "server-only";
-import { calendar_url } from "@/lib/event";
 import type { mail_config } from "./config";
 import {
   copy_labels,
@@ -48,7 +47,7 @@ export const confirmation_message = (
     "Tram 12 et 18, bus 91, arrêt Augustins, à 1 min à pied",
     "Parking Migros de la rue Dancet, à 4 min à pied",
     "",
-    `Ajoute le 2 décembre à ton agenda : ${calendar_url}`,
+    "Enregistre bien l'évènement dans ton agenda pour ne pas laisser passer la date.",
     "",
     "Un empêchement ? Réponds à ce mail, et nous libérerons ta place pour un autre patron.",
     "",
