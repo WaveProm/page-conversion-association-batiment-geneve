@@ -1,6 +1,5 @@
 import { LandingAuthority, LandingHero, LandingPain } from "@/sections/landing";
 import {
-  LandingExclusivity,
   LandingFit,
   LandingJoin,
   LandingReturns,
@@ -16,7 +15,6 @@ const LandingPage = () => (
     <div className="font-system">
       <LandingReturns />
       <LandingRevenue />
-      <LandingExclusivity />
       <LandingSteps />
       <LandingFit />
       <LandingJoin />

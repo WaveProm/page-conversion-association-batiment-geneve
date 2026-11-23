@@ -39,7 +39,6 @@ export const LandingReturns = () => (
         <KeyFigure
           figure="+2,2"
           label="patrons de plus qui vous recommandent"
-          source="Après un an de réunions mensuelles, chaque patron recevait des recommandations de 2,2&nbsp;membres de plus que d'un groupe rencontré une seule fois. Essai tiré au sort, Chine, 2014 (Cai et Szeidl, Quarterly Journal of Economics, 2018)."
         />
       </PhotoCard>
       <PhotoCard
@@ -62,7 +61,6 @@ export const LandingReturns = () => (
         <KeyFigure
           figure="53&nbsp;%"
           label="des patrons entourés de pairs dépassent leurs attentes de chiffre d'affaires, contre 37&nbsp;% de ceux qui avancent seuls"
-          source="Pendant le Covid, 53&nbsp;% des patrons réunis en petits groupes pour partager leurs difficultés ont vu leur chiffre d'affaires dépasser leurs attentes, contre 37&nbsp;% des patrons comparables hors groupe. Évaluation Peer Networks, Angleterre, 2020 à 2021."
         />
       </PhotoCard>
     </div>
@@ -106,71 +104,7 @@ export const LandingRevenue = () => (
             { value: 15, label: "+15 %" },
           ]}
         />
-        <p className="border-t border-line-low pt-3 text-xs leading-relaxed text-muted">
-          Essai tiré au sort sur 2&nbsp;820 jeunes entreprises chinoises, 2013 à
-          2015 : groupes de dix patrons réunis chaque mois pendant un an,
-          comparés à des entreprises sans réunions (Cai et Szeidl, Quarterly
-          Journal of Economics, 2018).
-        </p>
       </Card>
-    </Bento>
-  </SectionFrame>
-);
-
-export const LandingExclusivity = () => (
-  <SectionFrame
-    media={
-      <SplitPhoto
-        photo={bento_photos.empty_restaurant}
-        crop="lg:object-right"
-      />
-    }
-  >
-    <SectionTitle title="Vous serez la seule entreprise de votre métier dans votre futur réseau" />
-    <Bento>
-      <KeyFigure
-        figure="3&nbsp;013"
-        label="entreprises de construction à Genève, pour une seule place par métier"
-        source="Office fédéral de la statistique, STATENT, 2024."
-        tone="ink"
-      />
-      <Card className="p-5 sm:p-6">
-        <p className="text-xs">Les métiers déjà à la table</p>
-        <ul className="mt-3 flex flex-wrap gap-control text-label">
-          <li className="rounded-control border border-line-low px-3 py-1.5">
-            Architecture
-          </li>
-          <li className="rounded-control border border-line-low px-3 py-1.5">
-            Sanitaire
-          </li>
-          <li className="rounded-control border border-line-low px-3 py-1.5">
-            Sécurité
-          </li>
-          <li className="rounded-control border border-line-low px-3 py-1.5">
-            Immobilier
-          </li>
-          <li className="rounded-control border border-line-low px-3 py-1.5">
-            Vitrerie et stores
-          </li>
-          <li className="rounded-control border border-line-low px-3 py-1.5">
-            Peinture et papier peint
-          </li>
-          <li className="rounded-control border border-line-low px-3 py-1.5">
-            Ventilation
-          </li>
-          <li className="rounded-control border border-line-low px-3 py-1.5">
-            Travaux en hauteur
-          </li>
-          <li className="rounded-control border border-line-low px-3 py-1.5">
-            Thermographie du bâtiment
-          </li>
-        </ul>
-        <p className="mt-5 border-t border-line-low pt-4 text-body leading-snug">
-          Votre métier n'y figure pas ? Sa place est libre, pour vous ou pour un
-          concurrent.
-        </p>
-      </Card>
-      <Button href="#rejoindre">Je demande la place de mon métier</Button>
     </Bento>
   </SectionFrame>
 );
