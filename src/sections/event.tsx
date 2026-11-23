@@ -18,7 +18,13 @@ export const EventHero = () => (
         eyebrow={
           <span className="italic">Entrepreneurs du bâtiment&nbsp;:</span>
         }
-        title="Transformez votre pause de midi du mercredi 2 décembre en carnet d'adresses du bâtiment genevois."
+        title={
+          <>
+            Découvrez le réseau qui transforme un{" "}
+            <br className="max-sm:hidden" />
+            déjeuner par mois en chiffre d'affaires
+          </>
+        }
       />
     }
     proof={
