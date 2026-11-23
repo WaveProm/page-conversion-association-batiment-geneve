@@ -1,4 +1,5 @@
 import "server-only";
+import { calendar_url } from "@/lib/event";
 import type { mail_config } from "./config";
 import {
   copy_labels,
@@ -28,15 +29,33 @@ export const confirmation_message = (
   from: config.from,
   to: fields.email,
   replyTo: config.inbox,
-  subject: "Votre demande est bien reçue",
+  subject:
+    "🟢 Ta place du mercredi 2 décembre est réservée, réponds « OK » pour la confirmer",
   text: [
     greeting(fields.given_name),
     "",
-    "Nous avons bien reçu votre demande et nous revenons vers vous rapidement.",
+    "Ta place est réservée pour le déjeuner de l'Association Bâtiment Genève.",
+    "Pour la confirmer, réponds « OK » à ce mail.",
     "",
-    "Vous pouvez répondre directement à ce message pour la compléter.",
+    "Mercredi 2 décembre, de 12h à 14h",
+    "Restaurant des Vieux-Grenadiers, Rue de Carouge 92, 1205 Genève",
+    "Entrée offerte, fondue à 42 CHF, hors boissons",
     "",
-    "À très vite,",
+    "Au programme, un tour de présentation : chaque patron présente son entreprise en 30 secondes.",
+    "Prends tes cartes de visite, une pour chaque invité.",
+    "",
+    "Pour venir :",
+    "Tram 12 et 18, bus 91, arrêt Augustins, à 1 min à pied",
+    "Parking Migros de la rue Dancet, à 4 min à pied",
+    "",
+    `Ajoute le 2 décembre à ton agenda : ${calendar_url}`,
+    "",
+    "Un empêchement ? Réponds à ce mail, et nous libérerons ta place pour un autre patron.",
+    "",
+    "Au plaisir de t'accueillir à notre table,",
+    "",
+    "Erik Wagenaar",
+    "Président de l'Association Bâtiment Genève",
   ].join("\n"),
 });
 

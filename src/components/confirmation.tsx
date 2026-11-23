@@ -13,7 +13,7 @@ export const Confirmation = ({
   image: kept_image;
   alt: string;
   title: string;
-  lead: ReactNode;
+  lead?: ReactNode;
   children: ReactNode;
 }) => (
   <main
@@ -31,9 +31,11 @@ export const Confirmation = ({
         <h1 className="text-[clamp(2rem,9vw,3.5rem)] leading-[1.08] font-medium tracking-tight text-balance text-white">
           {title}
         </h1>
-        <p className="mt-3 text-lg leading-snug text-white/85 sm:text-xl">
-          {lead}
-        </p>
+        {lead && (
+          <p className="mt-3 text-lg leading-snug text-white/85 sm:text-xl">
+            {lead}
+          </p>
+        )}
         <div className={`${styles.bento} mt-6`}>{children}</div>
       </div>
     </div>
