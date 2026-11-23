@@ -14,7 +14,12 @@ export const EventHero = () => (
   <Hero
     video={kept_videos.wine_glasses}
     heading={
-      <HeroTitle title="Transformez votre pause de midi du mercredi 2 décembre en carnet d'adresses du bâtiment genevois." />
+      <HeroTitle
+        eyebrow={
+          <span className="italic">Entrepreneurs du bâtiment&nbsp;:</span>
+        }
+        title="Transformez votre pause de midi du mercredi 2 décembre en carnet d'adresses du bâtiment genevois."
+      />
     }
     proof={
       <BadgeRow>
@@ -31,10 +36,6 @@ export const EventHero = () => (
           <span>Aux Vieux-Grenadiers</span>
         </Badge>
         <Badge>
-          <Glyph name="door" className="size-[1.25em] bg-star" />
-          <span>Entrée libre</span>
-        </Badge>
-        <Badge>
           <Glyph name="people" className="size-[1.25em] bg-star" />
           <span>30 places</span>
         </Badge>
@@ -46,12 +47,6 @@ export const EventHero = () => (
     }
     actions={
       <CallToAction href="#inscription">Je réserve ma place</CallToAction>
-    }
-    details={
-      <>
-        <span>Pour les patrons et les représentants d&apos;entreprise</span>
-        <span>Construction, bâtiment et immobilier</span>
-      </>
     }
   />
 );
@@ -202,7 +197,7 @@ export const EventPractical = () => (
             Restaurant des Vieux-Grenadiers
           </p>
           <p className="mt-1 text-[15px] text-(--card-muted)">
-            Rue de Carouge&nbsp;92, 1205&nbsp;Genève · Parking de l&apos;Octroi
+            Rue de Carouge&nbsp;92, 1205&nbsp;Genève · Parking H&#8209;Cluse
           </p>
         </div>
         <CallToAction href={directions_url} external>

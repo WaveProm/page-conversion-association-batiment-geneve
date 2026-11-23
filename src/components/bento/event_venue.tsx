@@ -97,9 +97,18 @@ export const EventVenue = () => (
                 copy={aerial_copy}
                 mark={<Icon name="p-square-fill" />}
               >
-                <p>Parking de l'Octroi</p>
+                <p>Parking H&#8209;Cluse</p>
                 <p className="text-sm font-light text-white/90">
-                  480&nbsp;m à pied
+                  6&nbsp;min à pied
+                </p>
+              </GlassPill>
+              <GlassPill
+                copy={aerial_copy}
+                mark={<Icon name="train-lightrail-front-fill" />}
+              >
+                <p>Tram&nbsp;12 et&nbsp;18, bus&nbsp;91</p>
+                <p className="text-sm font-light text-white/90">
+                  Arrêt Augustins, 1&nbsp;min à pied
                 </p>
               </GlassPill>
             </ul>

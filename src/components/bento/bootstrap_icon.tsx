@@ -5,7 +5,8 @@ export type icon_name =
   | "clock-fill"
   | "geo-alt-fill"
   | "p-square-fill"
-  | "sign-turn-right";
+  | "sign-turn-right"
+  | "train-lightrail-front-fill";
 
 type icon_props = {
   name: icon_name;
