@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import type { kept_video } from "@/lib/kept_videos";
 import styles from "./card.module.css";
@@ -36,13 +37,15 @@ export const Hero = ({
       <div />
     </div>
     <div className="relative mx-auto flex min-h-[calc(100svh-1px)] w-full max-w-[1440px] flex-col justify-between gap-12 px-4 pt-6 pb-12 sm:min-h-svh sm:px-6 lg:pb-16">
-      <a
-        href="/"
-        className="w-fit text-[15px] leading-tight font-semibold tracking-tight text-white"
-      >
-        Association
-        <br />
-        Bâtiment Genève
+      <a href="/" className="w-fit">
+        <Image
+          src="/logo_abg_horizontal_inverse.svg"
+          alt="Association Bâtiment Genève"
+          width={1080}
+          height={212}
+          preload
+          className="h-9 w-auto sm:h-11"
+        />
       </a>
       <div>
         {heading}
