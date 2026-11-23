@@ -3,8 +3,7 @@ import { Icon } from "@/components/bento/bootstrap_icon";
 import { Button } from "@/components/bento/button";
 import { Chip, Chips } from "@/components/bento/chip";
 import { Field } from "@/components/bento/field";
-import { CardPhoto, ScenePhoto } from "@/components/bento/photo";
-import { PhotoCard } from "@/components/bento/photo_card";
+import { ScenePhoto } from "@/components/bento/photo";
 import { Pill } from "@/components/bento/pill";
 import { Quote } from "@/components/bento/quote";
 import { SceneFrame } from "@/components/bento/scene_frame";
@@ -13,66 +12,6 @@ import { ItemTitle, SectionTitle } from "@/components/bento/title_block";
 import { LeadForm } from "@/components/lead_form";
 import { bento_photos } from "@/lib/kept_images";
 import { trade_field } from "@/lib/lead_forms/lead_forms";
-
-const third_width = "(min-width: 64rem) 33vw, 100vw";
-
-export const EventIntroductions = () => (
-  <SectionFrame>
-    <SectionTitle title="30&nbsp;secondes, et chaque patron de la table connaît votre entreprise" />
-    <div className="grid gap-6 lg:grid-cols-3">
-      <PhotoCard
-        photo={
-          <CardPhoto
-            photo={bento_photos.standing_chat}
-            sizes={third_width}
-            crop="object-center"
-          />
-        }
-      >
-        <Card className="p-5 sm:p-6">
-          <ItemTitle title="Vous rencontrez les membres">
-            <p>
-              Des métiers complémentaires autour de la même table, tous actifs à
-              Genève.
-            </p>
-          </ItemTitle>
-        </Card>
-      </PhotoCard>
-      <PhotoCard
-        photo={
-          <CardPhoto
-            photo={bento_photos.evening_table}
-            sizes={third_width}
-            crop="object-center"
-          />
-        }
-      >
-        <Card className="p-5 sm:p-6">
-          <ItemTitle title="Vous présentez votre entreprise">
-            <p>
-              Au tour de table, votre activité et le contact que vous cherchez.
-            </p>
-          </ItemTitle>
-        </Card>
-      </PhotoCard>
-      <PhotoCard
-        photo={
-          <CardPhoto
-            photo={bento_photos.blank_cards}
-            sizes={third_width}
-            crop="object-center"
-          />
-        }
-      >
-        <Card className="p-5 sm:p-6">
-          <ItemTitle title="Vous repartez avec des contacts">
-            <p>Des entrepreneurs que vous pouvez rappeler dès le lendemain.</p>
-          </ItemTitle>
-        </Card>
-      </PhotoCard>
-    </div>
-  </SectionFrame>
-);
 
 export const EventTimeline = () => (
   <SceneFrame
@@ -164,7 +103,7 @@ export const EventQuestions = () => (
           <dl className="mt-4 divide-y divide-line-low text-body">
             <div className="flex justify-between gap-4 py-3">
               <dt>Entrée</dt>
-              <dd className="font-medium">Offerte</dd>
+              <dd className="font-medium text-chart">Offerte</dd>
             </div>
             <div className="flex justify-between gap-4 py-3">
               <dt>Fondue</dt>

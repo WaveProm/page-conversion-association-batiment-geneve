@@ -57,30 +57,6 @@ export const EventHero = () => (
   />
 );
 
-const Situation = ({ children }: { children: React.ReactNode }) => (
-  <li className="border-t border-(--card-line-low) py-4 text-[17px] leading-snug first:border-t-0 sm:text-lg">
-    {children}
-  </li>
-);
-
-export const EventPain = () => (
-  <SplitSection video={kept_videos.city_lights}>
-    <SectionTitle>Vos affaires dépendent encore du hasard&nbsp;?</SectionTitle>
-    <ul className={styles.root}>
-      <Situation>
-        Vous passez vos journées sur le terrain et vos soirées au bureau.
-      </Situation>
-      <Situation>
-        Vous portez seul les décisions et les coups durs de votre entreprise.
-      </Situation>
-      <Situation>
-        Vous cherchez un professionnel fiable à recommander, sans savoir à qui
-        faire confiance.
-      </Situation>
-    </ul>
-  </SplitSection>
-);
-
 export const EventMemberQuote = () => (
   <section className={`${styles.root} bg-page`}>
     <div className="mx-auto max-w-[1440px] px-4 py-24 sm:px-6 lg:py-32">
