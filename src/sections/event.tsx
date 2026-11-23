@@ -206,8 +206,7 @@ export const EventPractical = () => (
       </div>
       <ul className="mt-6">
         <Information glyph="ticket">
-          Entrée gratuite&nbsp;: vous réglez seulement votre repas et vos
-          consommations.
+          Vous réglez seulement votre repas et vos boissons.
         </Information>
         <Information glyph="people">
           Pour les patrons et les représentants d&apos;entreprise.
