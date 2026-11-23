@@ -11,12 +11,14 @@ export const Hero = ({
   proof,
   actions,
   details,
+  large_logo = false,
 }: {
   video: kept_video;
   heading: ReactNode;
   proof: ReactNode;
   actions: ReactNode;
   details?: ReactNode;
+  large_logo?: boolean;
 }) => (
   <section
     className={`${styles.root} ${styles.dark} relative overflow-hidden bg-ink`}
@@ -44,7 +46,9 @@ export const Hero = ({
           width={1080}
           height={212}
           preload
-          className="h-9 w-auto sm:h-11"
+          className={
+            large_logo ? "h-13.5 w-auto sm:h-16.5" : "h-9 w-auto sm:h-11"
+          }
         />
       </a>
       <div>

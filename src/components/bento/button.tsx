@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 type button_props = {
-  tone?: "principal" | "secondary";
+  tone?: "principal" | "secondary" | "brand";
   href?: string;
   children: ReactNode;
 };
@@ -14,9 +14,11 @@ export const Button = ({
 }: button_props) => {
   const className = cn(
     "flex min-h-14 min-w-0 items-center rounded-card border px-4 py-3.5 text-left text-button leading-snug font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink sm:min-h-11 sm:py-2.5 sm:text-body",
-    tone === "principal"
-      ? "border-selected bg-selected text-on-selected"
-      : "border-line-low bg-wash tabular-nums",
+    {
+      principal: "border-selected bg-selected text-on-selected",
+      secondary: "border-line-low bg-wash tabular-nums",
+      brand: "border-logo-red bg-logo-red text-white",
+    }[tone],
   );
   const content = (
     <>

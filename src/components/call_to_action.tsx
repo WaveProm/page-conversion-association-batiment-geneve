@@ -5,6 +5,7 @@ const tone_classes = {
   principal:
     "border-(--card-selected) bg-(--card-selected) text-(--card-on-selected)",
   secondary: "border-(--card-line-low) bg-(--card-wash) text-(--card-ink)",
+  brand: "border-logo-red bg-logo-red text-white",
 };
 
 export const Chevrons = () => (

@@ -75,7 +75,9 @@ export const EventTimeline = () => (
         <Pill
           icon="calendar-event-fill"
           action={
-            <Button href="#inscription">Je veux développer mon réseau</Button>
+            <Button href="#inscription" tone="brand">
+              Je veux développer mon réseau
+            </Button>
           }
         >
           <time dateTime="2026-12-02T12:00" className="flex flex-col">
@@ -176,7 +178,7 @@ export const EventBooking = () => (
           <span className="whitespace-nowrap">édition !</span> Merci à tous pour
           ce superbe <span className="whitespace-nowrap">événement »</span>
         </Quote>
-        <Button>Je réserve ma place</Button>
+        <Button tone="brand">Je réserve ma place</Button>
       </LeadForm>
     </Bento>
   </SceneFrame>
