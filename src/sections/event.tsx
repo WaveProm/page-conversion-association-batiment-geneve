@@ -8,14 +8,13 @@ import { AuthorityProof, Badge, Badges } from "@/components/proof";
 import { SectionTitle, SplitSection } from "@/components/split_section";
 import { directions_url } from "@/lib/event";
 import { kept_images } from "@/lib/kept_images";
+import { kept_videos } from "@/lib/kept_videos";
 
 export const EventHero = () => (
   <Hero
-    image={kept_images.standing_lunch}
-    alt="Lors d'un repas debout, une patronne et un patron échangent leurs cartes de visite"
-    position="object-[45%_40%]"
+    video={kept_videos.wine_glasses}
     heading={
-      <HeroTitle title="Présentez votre entreprise aux patrons du bâtiment genevois">
+      <HeroTitle title="Transformez votre pause de midi du mercredi 2 décembre en carnet d'adresses du bâtiment genevois.">
         <p>+ Mercredi 2&nbsp;décembre, de 12&nbsp;h à 14&nbsp;h</p>
         <p>+ Aux Vieux-Grenadiers, à Genève</p>
       </HeroTitle>
@@ -67,19 +66,14 @@ const Situation = ({ children }: { children: React.ReactNode }) => (
 );
 
 export const EventPain = () => (
-  <SplitSection
-    image={kept_images.van_lunch}
-    alt="À midi, un patron mange seul un sandwich dans sa camionnette au bord d'un chantier"
-    position="object-[60%_50%]"
-  >
-    <SectionTitle>Ces situations vous parlent&nbsp;?</SectionTitle>
+  <SplitSection video={kept_videos.city_lights}>
+    <SectionTitle>Vos affaires dépendent encore du hasard&nbsp;?</SectionTitle>
     <ul className={styles.root}>
       <Situation>
-        Votre pause de midi se passe seul, entre deux chantiers.
+        Vous passez vos journées sur le terrain et vos soirées au bureau.
       </Situation>
       <Situation>
-        Les soirées de réseautage généralistes vous laissent sans un seul
-        contact du métier.
+        Vous portez seul les décisions et les coups durs de votre entreprise.
       </Situation>
       <Situation>
         Vous cherchez un professionnel fiable à recommander, sans savoir à qui
@@ -95,7 +89,8 @@ export const EventAuthority = () => (
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
         <div className="max-w-2xl">
           <SectionTitle>
-            Une table tenue par les patrons du bâtiment genevois depuis 2023
+            Créé par des patrons du bâtiment genevois, pour des patrons comme
+            vous.
           </SectionTitle>
           <p className="text-[17px] leading-snug text-muted sm:text-lg">
             Chaque mois, les membres de l&apos;Association Bâtiment Genève

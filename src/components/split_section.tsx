@@ -1,34 +1,39 @@
 import type { ReactNode } from "react";
 import type { kept_image } from "@/lib/kept_images";
+import type { kept_video } from "@/lib/kept_videos";
+import { LoopingVideo } from "./looping_video";
 import { Photo } from "./photo";
 
-export const SplitSection = ({
-  id,
-  image,
-  alt,
-  position = "object-center",
-  children,
-}: {
-  id?: string;
-  image: kept_image;
-  alt: string;
-  position?: string;
-  children: ReactNode;
-}) => (
-  <section id={id} className="lg:flex lg:min-h-svh lg:items-center lg:py-20">
+type split_visual =
+  | { image: kept_image; alt: string; position?: string }
+  | { video: kept_video };
+
+export const SplitSection = (
+  props: { id?: string; children: ReactNode } & split_visual,
+) => (
+  <section
+    id={props.id}
+    className="lg:flex lg:min-h-svh lg:items-center lg:py-20"
+  >
     <div className="grid w-full lg:grid-cols-2">
-      <div
-        className={`relative overflow-hidden lg:aspect-auto lg:min-h-[calc(100svh-10rem)] ${image.aspect}`}
-      >
-        <Photo
-          image={image}
-          alt={alt}
-          sizes="(min-width: 1024px) 50vw, 100vw"
-          position={position}
-        />
-      </div>
+      {"video" in props ? (
+        <div className="relative aspect-[4/5] overflow-hidden lg:aspect-auto lg:min-h-[calc(100svh-10rem)]">
+          <LoopingVideo src={props.video.src} poster={props.video.poster} />
+        </div>
+      ) : (
+        <div
+          className={`relative overflow-hidden lg:aspect-auto lg:min-h-[calc(100svh-10rem)] ${props.image.aspect}`}
+        >
+          <Photo
+            image={props.image}
+            alt={props.alt}
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            position={props.position ?? "object-center"}
+          />
+        </div>
+      )}
       <div className="mx-auto flex w-full max-w-2xl flex-col justify-center px-4 py-12 sm:px-6 lg:mx-0 lg:max-w-none lg:py-0 lg:pr-[11%] lg:pl-[10%]">
-        {children}
+        {props.children}
       </div>
     </div>
   </section>

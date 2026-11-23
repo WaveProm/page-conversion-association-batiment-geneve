@@ -41,3 +41,4 @@ Sort:
 | retries left before the next `playing` event | `keep_playing` | its media event listeners | `keep_playing` |
 
 ## Amendments
+- `src/lib/kept_videos.ts` holds each kept video with its poster, `SplitSection` takes an image or a video, `LoopingVideo` plays both; it began as `hero_videos.ts`, `Hero` takes one by its `video` prop: the landing plays `power_team`, the film of the old page, the event page plays `wine_glasses`, the Artlist shot the human chose on 23.11.
