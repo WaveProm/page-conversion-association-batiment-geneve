@@ -90,11 +90,6 @@ export const EventAuthority = () => (
             Créé par des patrons du bâtiment genevois, pour des patrons comme
             vous.
           </SectionTitle>
-          <p className="text-[17px] leading-snug text-muted sm:text-lg">
-            Chaque mois, les membres de l&apos;Association Bâtiment Genève
-            déjeunent ensemble. Chaque trimestre, ils ouvrent leur table aux
-            patrons qui veulent les découvrir.
-          </p>
           <AuthorityProof />
         </div>
         <figure className="relative aspect-[3/2] overflow-hidden rounded-[1.75rem] lg:aspect-auto lg:min-h-full">
