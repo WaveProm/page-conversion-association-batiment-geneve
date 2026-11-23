@@ -12,7 +12,7 @@ import { kept_videos } from "@/lib/kept_videos";
 
 export const EventHero = () => (
   <Hero
-    video={kept_videos.wine_glasses}
+    video={kept_videos.power_team}
     heading={
       <HeroTitle
         eyebrow={
