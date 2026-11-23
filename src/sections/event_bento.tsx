@@ -155,30 +155,36 @@ export const EventTimeline = () => (
   </SceneFrame>
 );
 
-export const EventGuests = () => (
+export const EventQuestions = () => (
   <SectionFrame>
     <div className="w-full max-w-2xl lg:max-w-none">
-      <SectionTitle
-        title={
-          <>
-            Votre métier a déjà son{" "}
-            <span className="whitespace-nowrap">membre ?</span> Venez en invité
-          </>
-        }
-      />
+      <SectionTitle title="Questions fréquentes" />
       <Bento as="ul" className="lg:grid-cols-2">
-        <Card as="li" className="p-5 text-lg leading-snug sm:p-6">
-          Vous ne réglez que votre repas et vos boissons.
+        <Card as="li" className="p-5 sm:p-6">
+          <ItemTitle title="Ça coûte combien&nbsp;?">
+            <p>
+              L'entrée est offerte : vous ne réglez que votre repas et vos
+              boissons, 42&nbsp;CHF seulement.
+            </p>
+          </ItemTitle>
+          <dl className="mt-4 divide-y divide-line-low text-body">
+            <div className="flex justify-between gap-4 py-3">
+              <dt>Entrée</dt>
+              <dd className="font-medium">Offerte</dd>
+            </div>
+            <div className="flex justify-between gap-4 py-3">
+              <dt>Fondue</dt>
+              <dd className="font-medium">42&nbsp;CHF, hors boisson</dd>
+            </div>
+          </dl>
         </Card>
-        <Card as="li" className="p-5 text-lg leading-snug sm:p-6">
-          Le déjeuner est ouvert aux patrons et aux représentants d'une
-          entreprise, un commercial par exemple.
-        </Card>
-        <Card as="li" className="p-5 text-lg leading-snug sm:p-6">
-          Votre métier a déjà son membre ? Vous êtes le bienvenu en invité.
-        </Card>
-        <Card as="li" className="p-5 text-lg leading-snug sm:p-6">
-          Vous pouvez venir deux fois en invité au maximum.
+        <Card as="li" className="p-5 sm:p-6">
+          <ItemTitle title="Combien de fois je peux venir&nbsp;?">
+            <p>
+              Le groupe vous ouvre ses portes deux fois pour découvrir le réseau
+              avant de le rejoindre.
+            </p>
+          </ItemTitle>
         </Card>
       </Bento>
     </div>

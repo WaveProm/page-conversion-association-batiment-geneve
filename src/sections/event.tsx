@@ -16,15 +16,15 @@ export const EventHero = () => (
     heading={
       <HeroTitle
         eyebrow={
-          <span className="italic">Entrepreneurs du bâtiment&nbsp;:</span>
+          <span className="inline-flex items-center gap-[0.4em] italic">
+            <Glyph name="bricks" className="size-[1em] bg-star" />
+            <span>
+              Entrepreneurs du <span className="text-logo-red">bâtiment</span>
+              &nbsp;:
+            </span>
+          </span>
         }
-        title={
-          <>
-            Découvrez le réseau qui transforme un{" "}
-            <br className="max-sm:hidden" />
-            déjeuner par mois en chiffre d'affaires
-          </>
-        }
+        title="Venez réseauter autour d'une fondue&nbsp;!"
       />
     }
     proof={

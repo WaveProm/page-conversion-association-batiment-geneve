@@ -3,8 +3,8 @@ import { EventVenue } from "@/components/bento/event_venue";
 import { EventAuthority, EventHero, EventPain } from "@/sections/event";
 import {
   EventBooking,
-  EventGuests,
   EventIntroductions,
+  EventQuestions,
   EventTimeline,
 } from "@/sections/event_bento";
 
@@ -23,7 +23,7 @@ const EventPage = () => (
       <EventIntroductions />
       <EventTimeline />
       <EventVenue />
-      <EventGuests />
+      <EventQuestions />
       <EventBooking />
     </div>
   </main>
