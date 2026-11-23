@@ -8,6 +8,7 @@
   --color-muted: rgb(29 29 31 / 0.62);
   --color-frame: #f5f5f7;
   --color-star: #ffd60a;
+  --color-logo-red: #da291c;
 }
 
 @theme static {
