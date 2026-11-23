@@ -4,6 +4,7 @@ export type icon_name =
   | "calendar-event-fill"
   | "clock-fill"
   | "geo-alt-fill"
+  | "info-circle-fill"
   | "p-square-fill"
   | "sign-turn-right"
   | "train-lightrail-front-fill";

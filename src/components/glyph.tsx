@@ -15,6 +15,7 @@ const glyph_masks = {
   place: "[mask:url(/symbols/geo-alt-fill.svg)_center/contain_no-repeat]",
   door: "[mask:url(/symbols/door-open-fill.svg)_center/contain_no-repeat]",
   bricks: "[mask:url(/symbols/bricks.svg)_center/contain_no-repeat]",
+  house: "[mask:url(/symbols/house-fill.svg)_center/contain_no-repeat]",
   hourglass:
     "[mask:url(/symbols/hourglass-split.svg)_center/contain_no-repeat]",
 };

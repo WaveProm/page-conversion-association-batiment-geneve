@@ -1,4 +1,5 @@
 import { Bento, Card } from "@/components/bento/bento";
+import { Icon } from "@/components/bento/bootstrap_icon";
 import { Button } from "@/components/bento/button";
 import { Chip, Chips } from "@/components/bento/chip";
 import { Field } from "@/components/bento/field";
@@ -78,14 +79,7 @@ export const EventTimeline = () => (
     id="programme"
     photo={<ScenePhoto photo={bento_photos.glass_hall} crop="object-center" />}
   >
-    <SectionTitle
-      title={
-        <>
-          Votre mercredi <span className="whitespace-nowrap">2 décembre</span>{" "}
-          en cinq temps, de retour sur le terrain à 14&nbsp;h
-        </>
-      }
-    />
+    <SectionTitle title="Au programme" />
     <Bento>
       <Card className="px-5 py-2 sm:px-6">
         <ol className="divide-y divide-line-low">
@@ -125,7 +119,7 @@ export const EventTimeline = () => (
             >
               4
             </span>
-            <span className="text-lg leading-snug">Repas debout</span>
+            <span className="text-lg leading-snug">Fondue</span>
           </li>
           <li className="flex items-baseline gap-4 py-3">
             <span
@@ -216,8 +210,9 @@ export const EventBooking = () => (
         <Chip icon="calendar-event-fill">Mercredi 2&nbsp;décembre</Chip>
         <Chip icon="clock-fill">12h-14h</Chip>
       </Chips>
-      <Card className="p-5 text-body leading-snug sm:p-6">
-        Inscriptions jusqu'au lundi 30&nbsp;novembre.
+      <Card className="flex items-center gap-2 p-5 text-body leading-snug text-logo-red sm:p-6">
+        <Icon name="info-circle-fill" />
+        <span>Inscriptions jusqu'au lundi 30&nbsp;novembre 18:00.</span>
       </Card>
       <LeadForm
         form_id="evenement"

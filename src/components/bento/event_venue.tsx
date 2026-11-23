@@ -97,9 +97,9 @@ export const EventVenue = () => (
                 copy={aerial_copy}
                 mark={<Icon name="p-square-fill" />}
               >
-                <p>Parking de la rue Dancet</p>
+                <p>Parking Migros de la rue Dancet</p>
                 <p className="text-sm font-light text-white/90">
-                  1&nbsp;min à pied
+                  4&nbsp;min à pied
                 </p>
               </GlassPill>
               <GlassPill
