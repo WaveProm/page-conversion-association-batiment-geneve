@@ -28,15 +28,18 @@ export const confirmation_message = (
   from: config.from,
   to: fields.email,
   replyTo: config.inbox,
-  subject: "Votre demande est bien reçue",
+  subject: "🟢 Ta place au déjeuner du mercredi 2 décembre est réservée",
   text: [
     greeting(fields.given_name),
     "",
-    "Nous avons bien reçu votre demande et nous revenons vers vous rapidement.",
+    "Ta place au déjeuner des patrons du bâtiment est réservée.",
     "",
-    "Vous pouvez répondre directement à ce message pour la compléter.",
+    "Mercredi 2 décembre, 12h-14h, Aux Vieux-Grenadiers, Rue de Carouge 92, 1205 Genève.",
     "",
-    "À très vite,",
+    "Un empêchement ? Réponds simplement à ce mail.",
+    "",
+    "Erik Wagenaar",
+    "Président de l'Association Bâtiment Genève",
   ].join("\n"),
 });
 

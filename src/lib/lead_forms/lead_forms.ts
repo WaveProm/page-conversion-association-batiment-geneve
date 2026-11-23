@@ -8,6 +8,7 @@ export type lead_form = {
   id: lead_form_id;
   label: string;
   confirmation: "/merci" | "/evenement/merci";
+  destination: "ghl" | "sheet";
 };
 
 const lead_forms: Record<lead_form_id, lead_form> = {
@@ -15,11 +16,13 @@ const lead_forms: Record<lead_form_id, lead_form> = {
     id: "rejoindre",
     label: "Demande d'adhésion au réseau",
     confirmation: "/merci",
+    destination: "ghl",
   },
   evenement: {
     id: "evenement",
     label: "Inscription à l'événement du mercredi 2 décembre 2026",
     confirmation: "/evenement/merci",
+    destination: "sheet",
   },
 };
 
@@ -33,7 +36,7 @@ export const lead_form_of = (form_id: string): lead_form | undefined => {
 const text_of = (value: FormDataEntryValue | null) =>
   typeof value === "string" ? value.trim() : "";
 
-export const ghl_submission_of = (
+export const submission_of = (
   form: lead_form,
   form_data: FormData,
 ): FormData => {

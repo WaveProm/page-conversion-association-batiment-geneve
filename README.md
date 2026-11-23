@@ -24,6 +24,7 @@ cp .env.example .env
 | Meta     | `META_CAPI_ENABLED` | `META_CAPI_DATASET_ID`, `META_CAPI_ACCESS_TOKEN`, `META_CAPI_GRAPH_VERSION` (`v25.0`), `META_CAPI_PHONE_COUNTRY` (optional, ISO 3166-1 alpha-2 of the site, `CH` by default)       |
 | GHL      | `GHL_ENABLED`       | `GHL_API_TOKEN`, `GHL_LOCATION_ID`, `GHL_PIPELINE_ID`, `GHL_PIPELINE_STAGE_ID` (optional), `GHL_FREETEXT_FIELD_ID` (optional, the custom field for the free text)                  |
 | Mail     | `MAIL_ENABLED`      | `SMTP_HOST`, `SMTP_PORT` (`465`, or `587` for STARTTLS), `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM`, `MAIL_INBOX` (the domain mailbox, receives the copy)                           |
+| Sheets   | -                   | `SHEETS_WEBHOOK_URL`, the `/exec` URL of the Apps Script web app bound to the Sheet; missing, the row is logged `sheets: misconfigured`                                     |
 | WhatsApp | `WHATSAPP_ENABLED`  | `WHATSAPP_BUSINESS_TOKEN`, `WHATSAPP_MODEL` (the template name), `WHATSAPP_DISPATCH_NUMBER_1`, `WHATSAPP_DISPATCH_NUMBER_2` (optional), each number sent as written, `41766359652` |
 | e2e      | -                   | `E2E_LEAD_EMAIL`, the address the real submission test mails                                                                                                                       |
 | Rate limit | -                 | `UPSTASH_REDIS_REST_URL` (the agency database, `https://engaging-lemming-323051.upstash.io`, the same for every client), `UPSTASH_REDIS_REST_TOKEN` (Bitwarden), `RATE_LIMIT_ALLOWED_IPS` (optional, exact IPs never counted, comma-separated) |
@@ -158,6 +159,7 @@ src/lib/ghl/             deliver.ts is the entry, form_table.ts holds its table,
 src/lib/mail/            send.ts is the entry, form_table.ts holds its table, messages.ts the two mails
 src/lib/whatsapp_dispatch/ dispatch.ts is the entry, cloud_api.ts the call, the body and the guard outside production
 src/lib/rate_limit/      limit.ts is the entry, the limit and the key, upstash.ts the call
+src/lib/sheets/          append.ts, the row of a registration POSTed to the Apps Script webhook in after(), the 302 followed
 src/components/          field.tsx, lead_form.tsx, page_view.tsx
 src/app/                 page.tsx, actions.ts, confirmation/page.tsx, layout.tsx
 src/proxy.ts             mints the Meta identity cookies on every request
