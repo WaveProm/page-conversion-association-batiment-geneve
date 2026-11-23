@@ -154,7 +154,7 @@ export const EventProgram = () => (
             <Moment glyph="exchange">
               Tour de table&nbsp;: votre entreprise en 30&nbsp;secondes
             </Moment>
-            <Moment glyph="ticket">Repas debout</Moment>
+            <Moment glyph="ticket">Fondue</Moment>
             <Moment time="14 h" glyph="card">
               Réseautage libre
             </Moment>
@@ -203,7 +203,8 @@ export const EventPractical = () => (
             Restaurant des Vieux-Grenadiers
           </p>
           <p className="mt-1 text-[15px] text-(--card-muted)">
-            Rue de Carouge&nbsp;92, 1205&nbsp;Genève · Parking de la rue Dancet
+            Rue de Carouge&nbsp;92, 1205&nbsp;Genève · Parking Migros de la rue
+            Dancet
           </p>
         </div>
         <CallToAction href={directions_url} external>

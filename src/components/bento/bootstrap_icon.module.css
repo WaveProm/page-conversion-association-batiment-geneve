@@ -15,6 +15,10 @@
   --glyph: url(/symbols/geo-alt-fill.svg);
 }
 
+.info-circle-fill {
+  --glyph: url(/symbols/info-circle-fill.svg);
+}
+
 .p-square-fill {
   --glyph: url(/symbols/p-square-fill.svg);
 }
