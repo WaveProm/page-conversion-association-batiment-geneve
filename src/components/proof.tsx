@@ -16,6 +16,12 @@ export const Badge = ({
   </li>
 );
 
+export const BadgeRow = ({ children }: { children: ReactNode }) => (
+  <ul className="flex flex-wrap gap-(--card-gutter) text-[13px] leading-snug font-light tabular-nums sm:text-[15px]">
+    {children}
+  </ul>
+);
+
 export const Badges = ({ children }: { children: ReactNode }) => (
   <ul className="grid grid-cols-2 gap-(--card-gutter) text-[13px] leading-snug font-light tabular-nums sm:text-[15px]">
     {children}

@@ -9,6 +9,13 @@ const glyph_masks = {
   ticket: "[mask:url(/symbols/ticket.svg)_center/contain_no-repeat]",
   exchange: "[mask:url(/symbols/handshake.svg)_center/contain_no-repeat]",
   chart: "[mask:url(/symbols/chart.svg)_center/contain_no-repeat]",
+  calendar_event:
+    "[mask:url(/symbols/calendar-event-fill.svg)_center/contain_no-repeat]",
+  clock: "[mask:url(/symbols/clock-fill.svg)_center/contain_no-repeat]",
+  place: "[mask:url(/symbols/geo-alt-fill.svg)_center/contain_no-repeat]",
+  door: "[mask:url(/symbols/door-open-fill.svg)_center/contain_no-repeat]",
+  hourglass:
+    "[mask:url(/symbols/hourglass-split.svg)_center/contain_no-repeat]",
 };
 
 export type glyph_name = keyof typeof glyph_masks;
