@@ -6,7 +6,7 @@ const preview_image = {
   url: "/share_preview.jpg",
   width: 1200,
   height: 630,
-  alt: "Une porte ouverte sur une salle où des patrons du bâtiment discutent debout",
+  alt: "Une porte ouverte sur une salle où des professionnels du bâtiment discutent debout",
 };
 
 export const share_preview = (

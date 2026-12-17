@@ -11,7 +11,7 @@ import {
 const title = "Mercredi 2 décembre, Aux Vieux-Grenadiers";
 
 const description =
-  "Mercredi 2 décembre, de 12 h à 14 h, Aux Vieux-Grenadiers à Genève : présentez votre entreprise aux patrons de la construction, du bâtiment et de l'immobilier. 30 places.";
+  "Mercredi 2 décembre, de 12 h à 14 h, Aux Vieux-Grenadiers à Genève : présentez votre entreprise aux dirigeants de la construction, du bâtiment et de l'immobilier. 30 places.";
 
 export const metadata: Metadata = {
   title,

@@ -98,7 +98,7 @@ export const EventProgram = () => (
           >
             <Photo
               image={kept_images.pitch_circle}
-              alt="Une patronne présente son entreprise en trente secondes au cercle des invités"
+              alt="Une dirigeante présente son entreprise en trente secondes au cercle des invités"
               sizes="(min-width: 1024px) 45vw, 100vw"
             />
           </div>
@@ -163,7 +163,7 @@ export const EventPractical = () => (
           Vous réglez seulement votre repas et vos boissons.
         </Information>
         <Information glyph="people">
-          Pour les patrons et les représentants d&apos;entreprise.
+          Pour les dirigeants et les représentants d&apos;entreprise.
         </Information>
         <Information glyph="shield">
           Votre métier est déjà représenté dans le réseau&nbsp;? Venez comme

@@ -5,8 +5,8 @@ export const SiteFooter = () => (
         <span className="font-semibold text-ink">
           Association Bâtiment Genève
         </span>{" "}
-        · le réseau d&apos;affaires des patrons de la construction, du bâtiment
-        et de l&apos;immobilier à Genève
+        · le réseau d&apos;affaires des entreprises de la construction, du
+        bâtiment et de l&apos;immobilier à Genève
       </p>
       <p>© 2026 Association Bâtiment Genève</p>
     </div>

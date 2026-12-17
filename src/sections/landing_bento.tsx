@@ -17,7 +17,7 @@ const half_width = "(min-width: 64rem) 50vw, 100vw";
 
 export const LandingReturns = () => (
   <SectionFrame>
-    <SectionTitle title="Ce qu'un an à la table des patrons genevois vous rapporte" />
+    <SectionTitle title="Ce qu'un an à la table du bâtiment genevois vous rapporte" />
     <div className="grid gap-6 lg:grid-cols-2">
       <PhotoCard
         photo={
@@ -29,16 +29,16 @@ export const LandingReturns = () => (
         }
       >
         <Card className="p-5 sm:p-6">
-          <ItemTitle title="Rencontrez les patrons de votre domaine">
+          <ItemTitle title="Rencontrez les dirigeants de votre domaine">
             <p>
-              Chaque mois, autour de la même table, des patrons qui parlent
-              votre langage.
+              Chaque mois, autour de la même table, des professionnels qui
+              parlent votre langage.
             </p>
           </ItemTitle>
         </Card>
         <KeyFigure
           figure="+2,2"
-          label="patrons de plus qui vous recommandent"
+          label="professionnels de plus qui vous recommandent"
         />
       </PhotoCard>
       <PhotoCard
@@ -60,7 +60,7 @@ export const LandingReturns = () => (
         </Card>
         <KeyFigure
           figure="53&nbsp;%"
-          label="des patrons entourés de pairs dépassent leurs attentes de chiffre d'affaires, contre 37&nbsp;% de ceux qui avancent seuls"
+          label="des dirigeants entourés de pairs dépassent leurs attentes de chiffre d'affaires, contre 37&nbsp;% de ceux qui avancent seuls"
         />
       </PhotoCard>
     </div>
@@ -85,14 +85,14 @@ export const LandingRevenue = () => (
     <Bento className="mt-5">
       <Card className="@container min-w-0 p-5 sm:p-7">
         <p className="text-body leading-snug font-light sm:text-lg">
-          Chiffre d'affaires des entreprises dont les patrons se réunissent
+          Chiffre d'affaires des entreprises dont les dirigeants se réunissent
           chaque mois, comparé aux entreprises sans réunions
         </p>
         <p className="mt-6 text-display leading-none font-extralight tracking-tight text-gain-bright tabular-nums sm:mt-8">
           +10,3&nbsp;%
         </p>
         <GrowthChart
-          label="Chiffre d'affaires des entreprises dont les patrons se réunissent chaque mois, comparé aux entreprises sans réunions"
+          label="Chiffre d'affaires des entreprises dont les dirigeants se réunissent chaque mois, comparé aux entreprises sans réunions"
           points={[
             { year: "2013", value: 0, label: "0 %" },
             { year: "2014", value: 8.1, label: "+8,1 %" },
@@ -133,7 +133,7 @@ export const LandingSteps = () => (
         engagement.
       </Step>
       <Step mark="#2" title="Rencontrez les membres">
-        Présentez votre entreprise en 30&nbsp;secondes à chaque patron de la
+        Présentez votre entreprise en 30&nbsp;secondes à chaque membre de la
         table.
       </Step>
       <Step mark="#3" title="Rejoignez le réseau">
@@ -158,7 +158,7 @@ export const LandingFit = () => (
             </ItemTitle>
           </Card>
           <Card as="li" className="p-5 sm:p-6">
-            <ItemTitle title="Êtes-vous prêt à recevoir des clients recommandés par d'autres patrons de votre domaine ?">
+            <ItemTitle title="Êtes-vous prêt à recevoir des clients recommandés par d'autres entreprises de votre domaine ?">
               <p>
                 Tous les membres travaillent dans le bâtiment ou l'immobilier, à
                 Genève.
@@ -181,7 +181,7 @@ export const LandingFit = () => (
 
 export const LandingJoin = () => (
   <SectionFrame id="rejoindre">
-    <SectionTitle title="Votre place à la table des patrons genevois commence ici" />
+    <SectionTitle title="Votre place à la table du bâtiment genevois commence ici" />
     <div className="grid gap-6 lg:grid-cols-2">
       <PhotoCard
         photo={
@@ -195,8 +195,8 @@ export const LandingJoin = () => (
         <Card className="p-5 sm:p-6">
           <ItemTitle title="Rejoignez le réseau">
             <p>
-              Retrouvez chaque mois les patrons du bâtiment genevois, seule
-              entreprise de votre métier à leur table.
+              Retrouvez chaque mois les professionnels du bâtiment genevois,
+              seule entreprise de votre métier à leur table.
             </p>
           </ItemTitle>
         </Card>

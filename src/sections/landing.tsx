@@ -93,12 +93,12 @@ export const LandingAuthority = () => (
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
         <div className="max-w-2xl">
           <SectionTitle>
-            Créé par des patrons du bâtiment genevois, pour des patrons comme
-            vous.
+            Créé par des dirigeants du bâtiment genevois, pour des dirigeants
+            comme vous.
           </SectionTitle>
           <p className="text-[17px] leading-snug text-muted sm:text-lg">
-            En 2023, des patrons genevois de la construction, du bâtiment et de
-            l&apos;immobilier ont fait le même constat&nbsp;: aucun réseau
+            En 2023, des dirigeants genevois de la construction, du bâtiment et
+            de l&apos;immobilier ont fait le même constat&nbsp;: aucun réseau
             n&apos;était fait pour eux. Alors ils l&apos;ont créé.
           </p>
           <AuthorityProof />
@@ -106,7 +106,7 @@ export const LandingAuthority = () => (
         <figure className="relative aspect-[3/2] overflow-hidden rounded-[1.75rem] lg:aspect-auto lg:min-h-full">
           <Photo
             image={kept_images.meeting_support}
-            alt="Des patrons assis en rangs écoutent attentivement une présentation"
+            alt="Des dirigeants assis en rangs écoutent attentivement une présentation"
             sizes="(min-width: 1024px) 50vw, 100vw"
             position="object-[50%_50%]"
           />
@@ -153,10 +153,10 @@ export const LandingBenefits = () => (
       <ol className={`${styles.bento} mt-2`}>
         <Benefit
           glyph="people"
-          title="Rencontrez enfin les patrons de votre domaine"
+          title="Rencontrez enfin les dirigeants de votre domaine"
         >
           Le premier mercredi de chaque mois à midi, autour de la même table,
-          des patrons qui parlent votre langage.
+          des professionnels qui parlent votre langage.
         </Benefit>
         <Benefit glyph="chart" title="Recevez des clients recommandés">
           Les membres se recommandent entre eux auprès de leurs clients.
