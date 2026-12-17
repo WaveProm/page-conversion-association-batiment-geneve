@@ -8,7 +8,7 @@ import "./globals.css";
 const site_title = "Association Bâtiment Genève";
 
 const site_description =
-  "Le réseau d'affaires des patrons genevois de la construction, du bâtiment et de l'immobilier : un déjeuner par mois, une seule entreprise par métier.";
+  "Le réseau d'affaires des entreprises genevoises de la construction, du bâtiment et de l'immobilier : un déjeuner par mois, une seule entreprise par métier.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://batiment-geneve.ch"),

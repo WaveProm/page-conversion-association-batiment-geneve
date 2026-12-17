@@ -96,7 +96,6 @@ export const append_to_sheet = (form_data: FormData) => {
   const row = row_of(form_data);
   after(async () => {
     const result = await append_row(row);
-    if (result.ok) console.info("sheets: written");
-    else console.warn(`sheets: ${result.code}: ${result.message}`);
+    if (!result.ok) console.warn(`sheets: ${result.code}: ${result.message}`);
   });
 };
